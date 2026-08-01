@@ -2,7 +2,8 @@
 
 <h1 align="center">
 
-⚡ YAMALA LIEL STEPHEN ⚡
+ 
+ LIEL STEPHEN 
 
 </h1>
 
